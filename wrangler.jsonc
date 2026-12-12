@@ -1,0 +1,25 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mr-klean-pool-service",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-01-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": [
+      "/api/*",
+      "/services.html",
+      "/about.html",
+      "/contact.html",
+      "/special-offer.html",
+      "/goodyear-pool-service.html",
+      "/blog.html",
+      "/blog",
+      "/privacy.html"
+    ]
+  },
+  "observability": {
+    "enabled": true
+  }
+}
