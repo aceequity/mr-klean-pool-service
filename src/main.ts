@@ -4,6 +4,7 @@ import {
   BUSINESS_INFO,
   GALLERY_PHOTOS,
   RATING_SUMMARY,
+  SERVICE_ZIPS,
   VERIFIED_REVIEWS,
   type CustomerReview,
   type GalleryPhoto,
@@ -629,6 +630,100 @@ function initQuoteForm(): void {
   });
 }
 
+// 7. Interactive West Valley ZIP Code Service Checker + URL Query Prefill
+function initZipChecker(): void {
+  const form = document.getElementById('zip-checker-form') as HTMLFormElement | null;
+  const input = document.getElementById('zip-checker-input') as HTMLInputElement | null;
+  const resultEl = document.getElementById('zip-checker-result');
+  const cityInput = document.getElementById('quote-city') as HTMLInputElement | null;
+
+  // Support deep links from local city landing pages (e.g., index.html?city=Goodyear+85338#quote)
+  const params = new URLSearchParams(window.location.search);
+  const prefillCity = params.get('city');
+  const prefillService = params.get('service');
+  if (prefillCity && cityInput) {
+    cityInput.value = prefillCity;
+  }
+  const serviceSelect = document.getElementById('quote-service') as HTMLSelectElement | null;
+  if (prefillService && serviceSelect) {
+    serviceSelect.value = prefillService;
+  }
+
+  if (!form || !input || !resultEl) return;
+
+  const showZipResult = (raw: string) => {
+    const zip = raw.replace(/\D/g, '').slice(0, 5);
+    if (zip.length !== 5) {
+      resultEl.className = 'zip-result is-warn';
+      resultEl.innerHTML = 'Please enter a valid 5-digit Arizona ZIP code (for example: <strong>85392</strong>, <strong>85338</strong>, or <strong>85340</strong>).';
+      return;
+    }
+
+    const match = SERVICE_ZIPS[zip];
+    if (match) {
+      const badge =
+        match.tier === 'core'
+          ? 'Core Weekly Route · 50% Off First Month Eligible'
+          : 'West Valley Extended Route · Free Equipment Inspection';
+
+      resultEl.className = 'zip-result is-match';
+      resultEl.innerHTML = `
+        <div class="zip-result-inner">
+          <div>
+            <span class="zip-result-badge">${escapeHtml(badge)}</span>
+            <strong>Yes! Blaine services ${escapeHtml(match.city)} (${escapeHtml(match.zip)})</strong>
+            <p>Covering ${escapeHtml(match.neighborhoods)} for weekly cleaning, green-to-clean acid washes, and pump repair.</p>
+          </div>
+          <div class="zip-result-actions">
+            <button type="button" class="btn btn-primary btn-sm" data-zip-prefill="${escapeHtml(`${match.city}, AZ ${match.zip}`)}">
+              Get Quote for ${escapeHtml(match.zip)}
+            </button>
+            <a href="${match.pageHref}" class="btn btn-outline btn-sm">View ${escapeHtml(match.city)} Details</a>
+          </div>
+        </div>
+      `;
+
+      const prefillBtn = resultEl.querySelector<HTMLButtonElement>('[data-zip-prefill]');
+      prefillBtn?.addEventListener('click', () => {
+        if (cityInput && prefillBtn.dataset.zipPrefill) {
+          cityInput.value = prefillBtn.dataset.zipPrefill;
+        }
+        document.getElementById('quote')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        setTimeout(() => document.getElementById('quote-name')?.focus(), 420);
+      });
+    } else if (zip.startsWith('85')) {
+      resultEl.className = 'zip-result is-info';
+      resultEl.innerHTML = `
+        <div class="zip-result-inner">
+          <div>
+            <strong>Valley Availability Check for ${escapeHtml(zip)}</strong>
+            <p>Our core routes are in Avondale, Goodyear, and the West Valley, and Blaine also handles select Phoenix metro, indoor, and commercial pools. Call or text to check route openings!</p>
+          </div>
+          <div class="zip-result-actions">
+            <a href="${BUSINESS_INFO.phoneHref}" class="btn btn-call btn-sm">Call ${BUSINESS_INFO.phoneDisplay}</a>
+          </div>
+        </div>
+      `;
+    } else {
+      resultEl.className = 'zip-result is-warn';
+      resultEl.innerHTML = `ZIP code <strong>${escapeHtml(zip)}</strong> appears to be outside the Phoenix West Valley service area. Have a pool in Avondale, Goodyear, or Maricopa County? Call <a href="${BUSINESS_INFO.phoneHref}" style="font-weight:700;text-decoration:underline;">${BUSINESS_INFO.phoneDisplay}</a>.`;
+    }
+  };
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    showZipResult(input.value);
+  });
+
+  document.querySelectorAll<HTMLButtonElement>('[data-quick-zip]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const z = btn.dataset.quickZip ?? '';
+      input.value = z;
+      showZipResult(z);
+    });
+  });
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   initMobileNav();
   initReviews();
@@ -637,4 +732,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initGalleryAndLightbox();
   initFaqAccordion();
   initQuoteForm();
+  initZipChecker();
 });

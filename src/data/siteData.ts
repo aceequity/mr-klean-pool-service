@@ -350,3 +350,120 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     badge: 'Owner-Operated',
   },
 ];
+
+export interface ZipCoverageInfo {
+  zip: string;
+  city: string;
+  tier: 'core' | 'extended';
+  neighborhoods: string;
+  pageHref: string;
+}
+
+export const SERVICE_ZIPS: Record<string, ZipCoverageInfo> = {
+  '85392': {
+    zip: '85392',
+    city: 'Avondale',
+    tier: 'core',
+    neighborhoods: 'Rancho Santa Fe, Garden Lakes, Crystal Gardens & Bella Mirage (HQ)',
+    pageHref: './avondale-pool-service.html',
+  },
+  '85323': {
+    zip: '85323',
+    city: 'Avondale',
+    tier: 'core',
+    neighborhoods: 'Coldwater Springs, Corte Sierra, Rio Crossing & Historic Avondale',
+    pageHref: './avondale-pool-service.html',
+  },
+  '85338': {
+    zip: '85338',
+    city: 'Goodyear',
+    tier: 'core',
+    neighborhoods: 'Estrella Mountain Ranch, Canyon Trails, Sarival Village & Cottonflower',
+    pageHref: './goodyear-pool-service.html',
+  },
+  '85395': {
+    zip: '85395',
+    city: 'Goodyear',
+    tier: 'core',
+    neighborhoods: 'Palm Valley, PebbleCreek, Sedella & Litchfield Greens West',
+    pageHref: './goodyear-pool-service.html',
+  },
+  '85340': {
+    zip: '85340',
+    city: 'Litchfield Park',
+    tier: 'core',
+    neighborhoods: 'The Wigwam, Dreaming Summit, Russell Ranch & Village at Litchfield Park',
+    pageHref: './litchfield-park-pool-service.html',
+  },
+  '85353': {
+    zip: '85353',
+    city: 'Tolleson',
+    tier: 'core',
+    neighborhoods: 'Country Place, Sunridge Estates & West Valley Corridor',
+    pageHref: './litchfield-park-pool-service.html',
+  },
+  '85396': {
+    zip: '85396',
+    city: 'Buckeye (Verrado)',
+    tier: 'extended',
+    neighborhoods: 'Verrado, Victory at Verrado & Sun City Festival',
+    pageHref: './buckeye-surprise-pool-service.html',
+  },
+  '85326': {
+    zip: '85326',
+    city: 'Buckeye',
+    tier: 'extended',
+    neighborhoods: 'Sundance, Watson Estates, Blue Horizons & Tartesso',
+    pageHref: './buckeye-surprise-pool-service.html',
+  },
+  '85374': {
+    zip: '85374',
+    city: 'Surprise',
+    tier: 'extended',
+    neighborhoods: 'Sun City Grand, Sierra Montana & Original Town Site',
+    pageHref: './buckeye-surprise-pool-service.html',
+  },
+  '85379': {
+    zip: '85379',
+    city: 'Surprise',
+    tier: 'extended',
+    neighborhoods: 'Marley Park, Rancho Gabriela & Greer Ranch',
+    pageHref: './buckeye-surprise-pool-service.html',
+  },
+  '85388': {
+    zip: '85388',
+    city: 'Surprise',
+    tier: 'extended',
+    neighborhoods: 'Asante, Desert Oasis & Prasada West',
+    pageHref: './buckeye-surprise-pool-service.html',
+  },
+  '85307': {
+    zip: '85307',
+    city: 'Glendale (West)',
+    tier: 'extended',
+    neighborhoods: 'Luke AFB Corridor, Citrus Park & West Glendale',
+    pageHref: './litchfield-park-pool-service.html',
+  },
+  '85305': {
+    zip: '85305',
+    city: 'Glendale (Westgate)',
+    tier: 'extended',
+    neighborhoods: 'Westgate, Zanjero & Loop 101 West',
+    pageHref: './litchfield-park-pool-service.html',
+  },
+  '85303': {
+    zip: '85303',
+    city: 'Glendale',
+    tier: 'extended',
+    neighborhoods: 'Pendergast & West Glendale',
+    pageHref: './litchfield-park-pool-service.html',
+  },
+  '85037': {
+    zip: '85037',
+    city: 'West Phoenix',
+    tier: 'extended',
+    neighborhoods: 'Estrella Village & Maryvale West',
+    pageHref: './avondale-pool-service.html',
+  },
+};
+

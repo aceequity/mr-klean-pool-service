@@ -1774,8 +1774,234 @@ h4 {
   color: #94a3b8;
 }
 
+/* ZIP Code Service Checker & Local City/ZIP SEO Directory */
+.zip-checker-card {
+  margin-top: 28px;
+  background: var(--pool-50);
+  border: 1px solid var(--pool-200);
+  border-radius: var(--radius-lg);
+  padding: 22px 20px;
+}
+
+.zip-checker-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.zip-checker-input {
+  flex: 1 1 180px;
+  max-width: 260px;
+  padding: 11px 14px;
+  border: 1.5px solid var(--slate-300);
+  border-radius: 10px;
+  background: var(--surface-white);
+  color: var(--navy-900);
+  font-weight: 600;
+}
+
+.zip-checker-input:focus {
+  outline: none;
+  border-color: var(--pool-600);
+  box-shadow: 0 0 0 4px rgba(2, 132, 199, 0.14);
+}
+
+.zip-quick-picks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  font-size: 0.82rem;
+  color: var(--slate-600);
+}
+
+.zip-quick-btn {
+  border: 1px solid var(--pool-200);
+  background: var(--surface-white);
+  color: var(--pool-800);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.zip-quick-btn:hover {
+  background: var(--pool-600);
+  color: #ffffff;
+  border-color: var(--pool-600);
+}
+
+.zip-result {
+  display: none;
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  font-size: 0.9rem;
+}
+
+.zip-result.is-match {
+  display: block;
+  background: var(--surface-white);
+  border: 1.5px solid var(--teal-600);
+  color: var(--navy-900);
+}
+
+.zip-result.is-info {
+  display: block;
+  background: var(--surface-white);
+  border: 1.5px solid var(--pool-500);
+  color: var(--navy-900);
+}
+
+.zip-result.is-warn {
+  display: block;
+  background: var(--amber-50);
+  border: 1px solid #fde68a;
+  color: #92400e;
+}
+
+.zip-result-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.zip-result-inner p {
+  margin: 4px 0 0;
+  font-size: 0.86rem;
+  color: var(--slate-600);
+}
+
+.zip-result-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--teal-700);
+  background: var(--teal-50);
+  padding: 3px 9px;
+  border-radius: 999px;
+  margin-bottom: 6px;
+}
+
+.zip-result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.city-seo-grid {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+.city-seo-card {
+  background: var(--surface-white);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+.city-seo-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--pool-500);
+}
+
+.city-seo-zips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.zip-tag {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--pool-800);
+  background: var(--pool-50);
+  border: 1px solid var(--pool-200);
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+.city-seo-link {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--pool-700);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Local City Landing Page Breadcrumbs & Compact Hero */
+.local-hero {
+  background-color: var(--navy-950);
+  background-image:
+    linear-gradient(110deg, rgba(9, 17, 32, 0.92) 0%, rgba(3, 105, 161, 0.82) 100%),
+    var(--hero-bg-image, url('../images/hero-resort-pool.jpg'));
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  padding: 40px 0 52px;
+}
+
+.local-hero h1 {
+  color: #ffffff;
+  font-size: clamp(1.85rem, 4.5vw, 2.95rem);
+  margin-bottom: 14px;
+}
+
+.breadcrumb-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.84rem;
+  color: #bae6fd;
+  margin-bottom: 14px;
+}
+
+.breadcrumb-nav a:hover {
+  text-decoration: underline;
+  color: #ffffff;
+}
+
+.local-grid-2 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.local-card {
+  background: var(--surface-white);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
 /* Responsive Breakpoints */
 @media (min-width: 640px) {
+  .city-seo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .scorecards-row {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1794,6 +2020,15 @@ h4 {
 }
 
 @media (min-width: 900px) {
+  .city-seo-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .local-grid-2 {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: 36px;
+  }
+
   .desktop-nav {
     display: flex;
   }

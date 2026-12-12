@@ -18,7 +18,6 @@ const LEGACY_REDIRECTS: Record<string, string> = {
   '/about.html': '/#about',
   '/contact.html': '/#quote',
   '/special-offer.html': '/#special-offer',
-  '/goodyear-pool-service.html': '/#service-areas',
   '/blog.html': '/#green-to-clean',
   '/blog': '/#green-to-clean',
   '/privacy.html': '/#privacy',

@@ -28,97 +28,159 @@
       rel="stylesheet"
     />
 
-    <!-- LocalBusiness / PoolCleaningService JSON-LD Schema -->
+    <!-- LocalBusiness + ZIP-Level areaServed + FAQPage JSON-LD Schema -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
-        "additionalType": "https://schema.org/Service",
-        "@id": "https://www.mrkleanpoolservice.com/#business",
-        "name": "Mr. Klean Pool Service",
-        "alternateName": "Avondale Pool Cleaning Pro - Mr. Klean",
-        "description": "Owner-operated swimming pool cleaning, weekly maintenance with chemicals included, green-to-clean acid wash recovery, filter cleaning, and pool pump & equipment repair serving Avondale, Goodyear, and the Phoenix West Valley.",
-        "url": "https://www.mrkleanpoolservice.com/",
-        "telephone": "+1-480-795-9953",
-        "email": "mrkleanpoolservice@gmail.com",
-        "image": [
-          "https://www.mrkleanpoolservice.com/images/hero-resort-pool.jpg",
-          "https://www.mrkleanpoolservice.com/images/blaine-brushing-pool.jpg",
-          "https://www.mrkleanpoolservice.com/images/pool-crystal-clear-palms.jpg"
-        ],
-        "logo": "https://www.mrkleanpoolservice.com/images/mr-klean-header-logo.png",
-        "founder": {
-          "@type": "Person",
-          "name": "Blaine"
-        },
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "11003 W. Sunflower Place",
-          "addressLocality": "Avondale",
-          "addressRegion": "AZ",
-          "postalCode": "85392",
-          "addressCountry": "US"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 33.4911,
-          "longitude": -112.3258
-        },
-        "areaServed": [
-          { "@type": "City", "name": "Avondale", "containedInPlace": { "@type": "State", "name": "Arizona" } },
-          { "@type": "City", "name": "Goodyear", "containedInPlace": { "@type": "State", "name": "Arizona" } },
-          { "@type": "City", "name": "Litchfield Park", "containedInPlace": { "@type": "State", "name": "Arizona" } },
-          { "@type": "City", "name": "Tolleson", "containedInPlace": { "@type": "State", "name": "Arizona" } },
-          { "@type": "City", "name": "Buckeye", "containedInPlace": { "@type": "State", "name": "Arizona" } },
-          { "@type": "City", "name": "Surprise", "containedInPlace": { "@type": "State", "name": "Arizona" } }
-        ],
-        "openingHoursSpecification": [
+        "@graph": [
           {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-            "opens": "06:00",
-            "closes": "18:00"
-          }
-        ],
-        "priceRange": "$$",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "bestRating": "5",
-          "worstRating": "1",
-          "reviewCount": "150"
-        },
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "Pool Cleaning, Acid Wash & Repair Services",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Weekly Full-Service Pool Maintenance (Chemicals Included)"
-              }
+            "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
+            "additionalType": "https://schema.org/Service",
+            "@id": "https://www.mrkleanpoolservice.com/#business",
+            "name": "Mr. Klean Pool Service",
+            "alternateName": "Avondale Pool Cleaning Pro - Mr. Klean",
+            "description": "Owner-operated swimming pool cleaning, weekly maintenance with chemicals included, green-to-clean acid wash recovery, filter cleaning, and pool pump & equipment repair serving Avondale (85392, 85323), Goodyear (85338, 85395), Litchfield Park (85340), Tolleson (85353), Buckeye (85326, 85396), and Surprise (85374, 85379, 85388).",
+            "url": "https://www.mrkleanpoolservice.com/",
+            "telephone": "+1-480-795-9953",
+            "email": "mrkleanpoolservice@gmail.com",
+            "image": [
+              "https://www.mrkleanpoolservice.com/images/hero-resort-pool.jpg",
+              "https://www.mrkleanpoolservice.com/images/blaine-brushing-pool.jpg",
+              "https://www.mrkleanpoolservice.com/images/pool-crystal-clear-palms.jpg"
+            ],
+            "logo": "https://www.mrkleanpoolservice.com/images/mr-klean-header-logo.png",
+            "founder": {
+              "@type": "Person",
+              "name": "Blaine"
             },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Green-to-Clean Pool Recovery & Acid Wash"
-              }
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "11003 W. Sunflower Place",
+              "addressLocality": "Avondale",
+              "addressRegion": "AZ",
+              "postalCode": "85392",
+              "addressCountry": "US"
             },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Pool Pump, Filter & Equipment Repair with Free Inspection"
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 33.4911,
+              "longitude": -112.3258
+            },
+            "areaServed": [
+              { "@type": "City", "name": "Avondale", "containedInPlace": { "@type": "State", "name": "Arizona" } },
+              { "@type": "City", "name": "Goodyear", "containedInPlace": { "@type": "State", "name": "Arizona" } },
+              { "@type": "City", "name": "Litchfield Park", "containedInPlace": { "@type": "State", "name": "Arizona" } },
+              { "@type": "City", "name": "Tolleson", "containedInPlace": { "@type": "State", "name": "Arizona" } },
+              { "@type": "City", "name": "Buckeye", "containedInPlace": { "@type": "State", "name": "Arizona" } },
+              { "@type": "City", "name": "Surprise", "containedInPlace": { "@type": "State", "name": "Arizona" } },
+              { "@type": "PostalCodeRangeSpecification", "postalCodeBegin": "85323", "postalCodeEnd": "85396", "addressCountry": "US" },
+              { "@type": "Place", "name": "Avondale AZ 85392" },
+              { "@type": "Place", "name": "Avondale AZ 85323" },
+              { "@type": "Place", "name": "Goodyear AZ 85338" },
+              { "@type": "Place", "name": "Goodyear AZ 85395" },
+              { "@type": "Place", "name": "Litchfield Park AZ 85340" },
+              { "@type": "Place", "name": "Tolleson AZ 85353" },
+              { "@type": "Place", "name": "Buckeye AZ 85326" },
+              { "@type": "Place", "name": "Verrado Buckeye AZ 85396" },
+              { "@type": "Place", "name": "Surprise AZ 85374" },
+              { "@type": "Place", "name": "Surprise AZ 85379" },
+              { "@type": "Place", "name": "Surprise AZ 85388" }
+            ],
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+                "opens": "06:00",
+                "closes": "18:00"
               }
+            ],
+            "priceRange": "$$",
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": "4.9",
+              "bestRating": "5",
+              "worstRating": "1",
+              "reviewCount": "150"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Pool Cleaning, Acid Wash & Repair Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Weekly Full-Service Pool Maintenance (Chemicals Included)"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Green-to-Clean Pool Recovery & Acid Wash"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Pool Pump, Filter & Equipment Repair with Free Inspection"
+                  }
+                }
+              ]
             }
-          ]
-        }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://www.mrkleanpoolservice.com/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Should you DIY an acid wash or hire a professional pool cleaner?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "While a 7-step DIY acid wash is possible with a sump pump, diluted 3:1 water-to-acid mix, soda ash neutralization, and full PPE (respirator, goggles, gloves, boots), muriatic acid fumes are hazardous and improper dilution can permanently etch plaster or tile. Mr. Klean Pool Service performs safe commercial-grade acid washes across Avondale and Goodyear with flexible multi-month payment plans."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Why does pool water turn cloudy or milky in the Arizona desert heat?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Intense Arizona sun and heat rapidly dilute chlorine every day, while heavy swimming and pool parties introduce oils and bacteria. Keep swimmers out of cloudy water and schedule a free water evaluation at (480) 795-9953 to resolve the underlying chemical or filtration issue."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How often should I clean my pool filters in Avondale and Goodyear?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "We recommend cleaning pool filters every 3 months in Avondale, Goodyear, and West Valley Arizona because high winds and monsoon dust storms rapidly pack cartridge filters with fine silt, straining pump motors."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Are chemicals and equipment inspections included in weekly pool service?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Weekly full-service plans include essential chemicals (chlorine, pH adjustment, clarifier, algaecide, stain & scale preventer, and shock), wall and floor brushing, basket emptying, netting, and a complimentary visual equipment inspection."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do you offer payment plans for Green-to-Clean acid washes or repairs?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Mr. Klean Pool Service works with homeowner budgets and can split larger acid wash recovery jobs across several monthly payments when needed."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
-    <script type="module" crossorigin src="./assets/index-DnGpYAly.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CWJhFr01.css">
+    <script type="module" crossorigin src="./assets/main-YhrN4SoR.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/main-B0RhDLWk.css">
   </head>
   <body>
     <!-- Sticky Header -->
@@ -870,55 +932,140 @@
         </div>
       </section>
 
-      <!-- Avondale & Goodyear Local Service Area Spotlight -->
+      <!-- Avondale & Goodyear Local Service Area Spotlight + ZIP Code Checker -->
       <section class="section" id="service-areas" aria-labelledby="areas-heading">
-        <div class="container area-grid">
-          <div>
-            <p class="section-kicker">Local West Valley Experts</p>
-            <h2 class="section-title" id="areas-heading">Tailored Pool Care for Avondale, Goodyear &amp; West Valley Pools</h2>
-            <p style="color:var(--slate-700);margin:0 0 14px;">
-              In Arizona, your swimming pool isn’t a two-month summer luxury—it’s a year-round backyard asset and one of your home’s biggest investments. That’s why consistent professional care is something you can’t afford to go without.
-            </p>
-            <p style="color:var(--slate-700);margin:0 0 14px;">
-              Not all pools are built the same. Whether your Goodyear or Avondale home has a <strong>Pebble Tec</strong> or <strong>gunite</strong> finish, waterline tile, or stone water features, improper chemical dosing can permanently etch surfaces and damage your tile and water features. Blaine balances your chemistry precisely for Arizona’s intense UV heat and monsoon dust storms.
-            </p>
+        <div class="container">
+          <div class="area-grid">
+            <div>
+              <p class="section-kicker">Local West Valley Experts · ZIP Codes 85323–85396</p>
+              <h2 class="section-title" id="areas-heading">Tailored Pool Care for Avondale, Goodyear &amp; West Valley Pools</h2>
+              <p style="color:var(--slate-700);margin:0 0 14px;">
+                In Arizona, your swimming pool isn’t a two-month summer luxury—it’s a year-round backyard asset and one of your home’s biggest investments. That’s why consistent professional care is something you can’t afford to go without.
+              </p>
+              <p style="color:var(--slate-700);margin:0 0 14px;">
+                Not all pools are built the same. Whether your Goodyear or Avondale home has a <strong>Pebble Tec</strong> or <strong>gunite</strong> finish, waterline tile, or stone water features, improper chemical dosing can permanently etch surfaces and damage your tile and water features. Blaine balances your chemistry precisely for Arizona’s intense UV heat and monsoon dust storms.
+              </p>
 
-            <div class="area-pills" aria-label="Cities served in the Phoenix West Valley">
-              <span class="area-pill is-primary">Avondale, AZ (HQ)</span>
-              <span class="area-pill is-primary">Goodyear, AZ</span>
-              <span class="area-pill">Litchfield Park</span>
-              <span class="area-pill">Tolleson</span>
-              <span class="area-pill">Buckeye</span>
-              <span class="area-pill">Surprise</span>
-              <span class="area-pill">Glendale</span>
-              <span class="area-pill">West Valley Phoenix</span>
+              <!-- Interactive ZIP Code Service Checker -->
+              <div class="zip-checker-card">
+                <strong style="display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:1.05rem;color:var(--navy-900);">
+                  Check Your West Valley ZIP Code
+                </strong>
+                <p style="margin:4px 0 0;font-size:0.88rem;color:var(--slate-600);">
+                  Enter your 5-digit ZIP code to confirm weekly route coverage and neighborhood service details.
+                </p>
+                <form class="zip-checker-form" id="zip-checker-form" novalidate>
+                  <label for="zip-checker-input" class="sr-only">Enter 5-digit Arizona ZIP code</label>
+                  <input
+                    type="text"
+                    id="zip-checker-input"
+                    class="zip-checker-input"
+                    inputmode="numeric"
+                    maxlength="5"
+                    placeholder="e.g. 85392 or 85338"
+                    autocomplete="postal-code"
+                  />
+                  <button type="submit" class="btn btn-primary btn-sm">Check ZIP</button>
+                </form>
+                <div class="zip-quick-picks" aria-label="Popular West Valley ZIP codes">
+                  <span>Quick check:</span>
+                  <button type="button" class="zip-quick-btn" data-quick-zip="85392">85392</button>
+                  <button type="button" class="zip-quick-btn" data-quick-zip="85323">85323</button>
+                  <button type="button" class="zip-quick-btn" data-quick-zip="85338">85338</button>
+                  <button type="button" class="zip-quick-btn" data-quick-zip="85395">85395</button>
+                  <button type="button" class="zip-quick-btn" data-quick-zip="85340">85340</button>
+                  <button type="button" class="zip-quick-btn" data-quick-zip="85353">85353</button>
+                  <button type="button" class="zip-quick-btn" data-quick-zip="85396">85396</button>
+                  <button type="button" class="zip-quick-btn" data-quick-zip="85379">85379</button>
+                </div>
+                <div id="zip-checker-result" class="zip-result" role="status" aria-live="polite"></div>
+              </div>
             </div>
 
-            <a href="#quote" class="btn btn-primary">Schedule Your Free Local Walkthrough</a>
-          </div>
-
-          <div class="area-photo-card">
-            <img
-              src="./images/pool-crystal-clear-palms.jpg"
-              alt="Crystal-clear West Valley backyard pool reflecting palm trees after Mr. Klean Pool Service care"
-              loading="lazy"
-            />
-            <div class="area-photo-body">
-              <div style="display:flex;align-items:center;gap:14px;">
-                <img
-                  src="./images/blaine-basket-cleaning.jpg"
-                  alt="Blaine emptying leaves from a Goodyear pool skimmer basket"
-                  style="width:74px;height:74px;border-radius:10px;object-fit:cover;flex-shrink:0;"
-                  loading="lazy"
-                />
-                <div>
-                  <strong style="display:block;font-size:0.98rem;margin-bottom:4px;">Winter Tune-Up Tip for AZ Pools</strong>
-                  <p style="margin:0;font-size:0.86rem;color:var(--slate-600);">
-                    Cool winter weather is the best window for major pump, filter, or heater repairs—your pump can pause for 1–2 days without turning the pool green, and seasonal parts often cost less.
-                  </p>
+            <div class="area-photo-card">
+              <img
+                src="./images/pool-crystal-clear-palms.jpg"
+                alt="Crystal-clear West Valley backyard pool reflecting palm trees after Mr. Klean Pool Service care"
+                loading="lazy"
+              />
+              <div class="area-photo-body">
+                <div style="display:flex;align-items:center;gap:14px;">
+                  <img
+                    src="./images/blaine-basket-cleaning.jpg"
+                    alt="Blaine emptying leaves from a Goodyear pool skimmer basket"
+                    style="width:74px;height:74px;border-radius:10px;object-fit:cover;flex-shrink:0;"
+                    loading="lazy"
+                  />
+                  <div>
+                    <strong style="display:block;font-size:0.98rem;margin-bottom:4px;">Winter Tune-Up Tip for AZ Pools</strong>
+                    <p style="margin:0;font-size:0.86rem;color:var(--slate-600);">
+                      Cool winter weather is the best window for major pump, filter, or heater repairs—your pump can pause for 1–2 days without turning the pool green, and seasonal parts often cost less.
+                    </p>
+                  </div>
                 </div>
               </div>
             </div>
+          </div>
+
+          <!-- Dedicated Local SEO City & ZIP Landing Pages -->
+          <div class="city-seo-grid" aria-label="Dedicated West Valley City and ZIP Service Pages">
+            <a href="./avondale-pool-service.html" class="city-seo-card">
+              <div>
+                <h3 style="font-size:1.08rem;margin-bottom:8px;">Avondale Pool Service</h3>
+                <div class="city-seo-zips" style="margin-bottom:10px;">
+                  <span class="zip-tag">85392 (HQ)</span>
+                  <span class="zip-tag">85323</span>
+                </div>
+                <p style="margin:0;font-size:0.86rem;color:var(--slate-600);">
+                  Rancho Santa Fe, Garden Lakes, Crystal Gardens, Coldwater Springs &amp; Corte Sierra.
+                </p>
+              </div>
+              <span class="city-seo-link">Explore Avondale Care →</span>
+            </a>
+
+            <a href="./goodyear-pool-service.html" class="city-seo-card">
+              <div>
+                <h3 style="font-size:1.08rem;margin-bottom:8px;">Goodyear Pool Service</h3>
+                <div class="city-seo-zips" style="margin-bottom:10px;">
+                  <span class="zip-tag">85338</span>
+                  <span class="zip-tag">85395</span>
+                </div>
+                <p style="margin:0;font-size:0.86rem;color:var(--slate-600);">
+                  Estrella Mountain Ranch, Palm Valley, PebbleCreek, Canyon Trails &amp; Sarival Village.
+                </p>
+              </div>
+              <span class="city-seo-link">Explore Goodyear Care →</span>
+            </a>
+
+            <a href="./litchfield-park-pool-service.html" class="city-seo-card">
+              <div>
+                <h3 style="font-size:1.08rem;margin-bottom:8px;">Litchfield Park &amp; Tolleson</h3>
+                <div class="city-seo-zips" style="margin-bottom:10px;">
+                  <span class="zip-tag">85340</span>
+                  <span class="zip-tag">85353</span>
+                </div>
+                <p style="margin:0;font-size:0.86rem;color:var(--slate-600);">
+                  The Wigwam area, Dreaming Summit, Russell Ranch, Country Place &amp; West Glendale.
+                </p>
+              </div>
+              <span class="city-seo-link">Explore Litchfield Care →</span>
+            </a>
+
+            <a href="./buckeye-surprise-pool-service.html" class="city-seo-card">
+              <div>
+                <h3 style="font-size:1.08rem;margin-bottom:8px;">Buckeye &amp; Surprise</h3>
+                <div class="city-seo-zips" style="margin-bottom:10px;">
+                  <span class="zip-tag">85396</span>
+                  <span class="zip-tag">85326</span>
+                  <span class="zip-tag">85374</span>
+                  <span class="zip-tag">85379</span>
+                </div>
+                <p style="margin:0;font-size:0.86rem;color:var(--slate-600);">
+                  Verrado, Sundance, Marley Park, Sierra Montana, Sun City Grand &amp; Asante.
+                </p>
+              </div>
+              <span class="city-seo-link">Explore Buckeye/Surprise →</span>
+            </a>
           </div>
         </div>
       </section>
@@ -1119,16 +1266,14 @@
           </div>
 
           <div class="footer-col">
-            <h3>West Valley Service Areas</h3>
+            <h3>West Valley Service Areas &amp; ZIPs</h3>
             <div class="footer-areas" style="margin-bottom:18px;">
-              <span class="footer-area-tag">Avondale, AZ 85392</span>
-              <span class="footer-area-tag">Goodyear, AZ</span>
-              <span class="footer-area-tag">Litchfield Park</span>
-              <span class="footer-area-tag">Tolleson</span>
-              <span class="footer-area-tag">Buckeye</span>
-              <span class="footer-area-tag">Surprise</span>
-              <span class="footer-area-tag">Glendale</span>
-              <span class="footer-area-tag">Phoenix West Valley</span>
+              <a href="./avondale-pool-service.html" class="footer-area-tag">Avondale (85392, 85323)</a>
+              <a href="./goodyear-pool-service.html" class="footer-area-tag">Goodyear (85338, 85395)</a>
+              <a href="./litchfield-park-pool-service.html" class="footer-area-tag">Litchfield Park (85340)</a>
+              <a href="./litchfield-park-pool-service.html" class="footer-area-tag">Tolleson (85353)</a>
+              <a href="./buckeye-surprise-pool-service.html" class="footer-area-tag">Buckeye / Verrado (85326, 85396)</a>
+              <a href="./buckeye-surprise-pool-service.html" class="footer-area-tag">Surprise (85374, 85379, 85388)</a>
             </div>
             <h3>Quick Links</h3>
             <ul class="footer-nap-list" style="grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;">
